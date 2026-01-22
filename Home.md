@@ -1,5 +1,19 @@
 Welcome to the system_analist wiki!
 
-## Investigar como lanzar un curl al entorno de pre de rpae para comprobar conectividad o otra forma de comprobar si una url es accesible por un puerto
+### Incidencia 1560116
 
-Desde la VDI no he podido instalar curl,  usando
+Perdida de conectividad con rpae en pre
+
+- Comprobar que el servidor escucha en el puerto 443
+
+Microsoft Telnet> open 10.108.23.69 443
+Connected ^^
+
+Esa ip no es la de la máquina si no la vip.
+
+Si esa prueba es correcta la siguiente es intentar abrir la página con las URLs de endpoint publicadas.
+
+Bien desde el navegador o con un curl
+
+Pendiente de ver si se puede abrir la web desde el servidor directamente sin pasar por balanceador.
+
