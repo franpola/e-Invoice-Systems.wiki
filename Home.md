@@ -4,18 +4,18 @@ Welcome to the system_analist wiki!
 
 Perdida de conectividad con rpae en pre
 
-1. Comprobar que el servidor escucha en el puerto 443
+Comprobamos que el servidor escucha en el puerto 443 a través de la vip
 
 ```
 Microsoft Telnet> open 10.xxx.xxx.69 443
 Connected ^^
 ```
 
-Esa ip no es la de la máquina si no la vip.
+Si esa prueba es correcta la siguiente es intentar abrir la página con las URLs de endpoint publicadas.
 
-2. Si esa prueba es correcta la siguiente es intentar abrir la página con las URLs de endpoint publicadas.
+Si se prueba en el navegador solo el dominio , aunque el servidor este arriba te puede devolver un 404.
 
-2.1 Bien desde el navegador o con un curl
+Bien desde el navegador o con un curl
 
 Pendiente de ver si se puede abrir la web desde el servidor directamente sin pasar por balanceador o con el resto de URLs disponibles publicadas
 
