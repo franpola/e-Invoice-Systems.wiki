@@ -23,3 +23,13 @@ y nombren diferentes autorizados de perfil.
 
 Saludos
 
+## Apertura de incidencias/peticiones de servicio sin identificar con Autentica
+Buenos días: 
+
+Cualquier incidencia de organismos adheridos a FACe tienen que estar autenticados previamente con Autentica para poder identificar al usuario que está solicitando algo o reportando un error. 
+
+Por favor, abra una nueva incidencia autenticándose previamente. 
+
+Toda la documentación, como el manual de organismos, está publicada en el área de descargas de la página para FACe del portal del PAe en: https://administracionelectronica.gob.es/ctt/face Saludos.
+
+Saludos
