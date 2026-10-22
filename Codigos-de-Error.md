@@ -11,9 +11,9 @@
 
 # Verificación de seguridad SOAP
 
-| Código | Descripción |
-|----------|------------|
-| 100 | La firma de la petición SOAP no es válida |
+| Código | Descripción | Resolucion | Referencia |
+|----------|------------|-----------|------------|
+| 100 | La firma de la petición SOAP no es válida |El error que reciben hace referencia a la firma de la petición SOAP que envían a los servicios web de FACe y no a la firma de la factura electrónica. Refiere problemas con el tamaño de la factura que excede tamaño para ser enviado a @firma (max 7mb) | I116062 |
 | 101 | La petición SOAP viene vacía |
 | 102 | La petición SOAP no está bien construida: no se encuentra el SOAP Envelope |
 | 103 | La petición SOAP no está bien construida: no se encuentra el SOAP Body |
