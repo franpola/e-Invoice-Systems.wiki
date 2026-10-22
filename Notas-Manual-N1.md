@@ -33,3 +33,16 @@ Por favor, abra una nueva incidencia autenticándose previamente.
 Toda la documentación, como el manual de organismos, está publicada en el área de descargas de la página para FACe del portal del PAe en: https://administracionelectronica.gob.es/ctt/face Saludos.
 
 Saludos
+
+## Problema identificación con sello en organismos
+
+Buenos días: 
+
+El error "Responder/AuthFailed: 003002 - Type of certificate not allowed (8)" ocurre porque se están intentando
+identificar en el portal de organismos, que utiliza AutenticA, con un certificado de sello de empresa, tipo 8, y
+ no es válido para AutenticA, ya que no se relaciona con una persona física.
+
+ Pueden identificarse con un certificado personal, tipo 0, de empleado público, tipo 5...
+
+ Saludos.
+
