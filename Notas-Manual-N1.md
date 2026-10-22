@@ -1,0 +1,25 @@
+## Solicitud alta integrador
+
+Buenos días, 
+
+Desde el pasado 28 de febrero está operativa la nueva versión de FACe en la que ya no hace falta este tipo de soliciutd. 
+
+- Si usa la versión de escritorio de Facturae puede dar de alta su certificado en: https://proveedores.face.gob.es/area-privada/certificados/listado 
+- Si tiene la factura ya conformada y simplemente la quiere remitir al organismo correspondiente no necesita darse de alta en ningún sitio, logándose podrá remitir y consultar sus facturas. 
+- Si quiere comunicarse con FACe a través de los servicios web automatizados deberá de gestionar su perfil previamente en: https://integradores.face.gob.es/inicio 
+
+Saludos
+
+## Solicitud de actualización de certificados para RFC
+
+Buenos días, 
+
+En esta nueva versión de FACe ya no es necesario poner incidencia para poder actualizar los certificados de los RCF. 
+
+En el [portal de integradores](https://integradores.face.gob.es/inicio) los administradores globales o el certificado
+de la propia entidad, podrán gestionar de manera autónoma el perfil del RCF, asociar o desasociar certificados y
+gestionar autorizados del perfil. Les recomendamos que se loguen con un certificado de la entidad la primera vez 
+y nombren diferentes autorizados de perfil. 
+
+Saludos
+
