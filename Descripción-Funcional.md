@@ -7,6 +7,8 @@
    * Comprobación de si ya la factura ya ha sido presentada
 
 2. Envío de facturas
+   * el proveedor deberá presentar la factura debidamente cumplimentada y firmada. Además podrá remitir hasta 5 anexos en PDF y HTML. Dentro de la factura también se podrán anexar documentos en PDF (todas las versiones de FACTURAe) y HTLM (sólo la versión 3.2.2).
+
 3. Verificador del CSV de justificantes
    * Aporta validez legal
 
