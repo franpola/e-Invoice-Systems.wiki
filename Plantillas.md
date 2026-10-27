@@ -27,3 +27,28 @@ Gracias.
 El soporte técnico a la aplicación Facturae de generación de facturas electrónicas ha dejado de prestarse. Desde FACe únicamente se atienden incidencias de remisión y consulta de facturas, no se atienden cuestiones de generación de facturas electrónicas o de problemas relacionados con Facturae. Si tiene necesidad de remitir una factura a la administración pública y no sabe cómo hacerlo, en el siguiente [enlace](https://face.gob.es/es/proveedores-servicios) puede encontrar un listado de empresas de servicios de facturación que ya están conectadas con FACe. En dicho listado se informa de los diferentes servicios que ofrecen cada una de ellas y si éstos son gratuitos o de pago.
 
 Un saludo
+
+## En respuesta a incidencias de recepcion masiva de correos
+
+Recepción de correos electrónicos repetidos de cambio de estado de facturas.
+
+Buenos días
+
+
+Hemos revisado la información facilitada y para poder analizar la incidencia necesitamos que nos indiquen los números de registro de las dos facturas afectadas y el correo electrónico en el que están recibiendo las notificaciones.
+
+
+
+Asimismo les agradeceríamos que nos confirmaran desde cuándo se produce esta situación y que adjunten un ejemplo completo de alguno de los correos recibidos.
+
+Número de registro FACe o REGAGE de las dos facturas afectadas.
+Correo electrónico donde reciben las notificaciones.
+Fecha aproximada de inicio del problema.
+Ejemplo de alguno de los correos recibidos incluyendo cabeceras si es posible.
+Confirmación de si existen más usuarios afectados en la misma organización.
+
+Una vez dispongamos de esta información podremos revisar el caso y trasladarlo al equipo correspondiente para su análisis.
+
+
+
+Saludos.
