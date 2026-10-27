@@ -21,3 +21,9 @@ Buenos días.
 Le indicamos que en el entorno de Producción de FACe el tamaño total de la factura, incluyendo los anexos, no pueden superar los 8 MB de tamaño. El número límite de archivos anexos es de 5, éstos deben estar en formato .pdf o .html y de forma individual, cada anexo no puede ocupar más de 2MB. Estas condiciones se dan también para peticiones WS, teniendo en cuenta que también forma parte del límite de tamaño lo que ocupe la propia petición enviada.
 
 Gracias.
+
+## En respuesta a cuestiones de elaboración de facturas con el programa Facturae
+
+El soporte técnico a la aplicación Facturae de generación de facturas electrónicas ha dejado de prestarse. Desde FACe únicamente se atienden incidencias de remisión y consulta de facturas, no se atienden cuestiones de generación de facturas electrónicas o de problemas relacionados con Facturae. Si tiene necesidad de remitir una factura a la administración pública y no sabe cómo hacerlo, en el siguiente [enlace](https://face.gob.es/es/proveedores-servicios) puede encontrar un listado de empresas de servicios de facturación que ya están conectadas con FACe. En dicho listado se informa de los diferentes servicios que ofrecen cada una de ellas y si éstos son gratuitos o de pago.
+
+Un saludo
