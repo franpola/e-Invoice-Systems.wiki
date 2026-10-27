@@ -13,3 +13,11 @@ Para poder analizar la incidencia y ayudarle a resolverla, necesitamos que nos f
 Le rogamos que adjunte toda la documentación y los ficheros necesarios a esta incidencia. Asimismo, no dude en proporcionarnos cualquier información adicional que considere relevante, ya que cuantos más detalles dispongamos, más ágil y preciso será el análisis del problema.
 
 Gracias de antemano por su colaboración.
+
+## En respuesta a consultas relacionadas con el tamaño de los archivos adjuntos
+
+Buenos días.
+
+Le indicamos que en el entorno de Producción de FACe el tamaño total de la factura, incluyendo los anexos, no pueden superar los 8 MB de tamaño. El número límite de archivos anexos es de 5, éstos deben estar en formato .pdf o .html y de forma individual, cada anexo no puede ocupar más de 2MB. Estas condiciones se dan también para peticiones WS, teniendo en cuenta que también forma parte del límite de tamaño lo que ocupe la propia petición enviada.
+
+Gracias.
