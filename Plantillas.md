@@ -4,7 +4,7 @@ Buenos días,
 
 Si en el pie de la factura aparece lo siguiente:
 
-DIRECCION DE VALIDACIÓN: https//se-run.redsara.es/oihd08bd
+DIRECCION DE VALIDACIÓN: https://se-run.redsara.es/oihd08bd
 
 Significa que la factura se ha remitido al entorno de pruebas y por lo tanto no llegará a su destino y tendrá que enviarla de nuevo desde el portal de Producción: https://proveedores.face.gob.es/inicio
 
