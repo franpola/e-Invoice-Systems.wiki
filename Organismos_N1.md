@@ -8,7 +8,7 @@ Personas que abren incidencias o peticiones de servicio solicitando p**ermisos s
 ## 2. Solicitud de creación o modificación de usuarios de una unidad
 ### Resumen incidencia
 Se recibe una incidencia en la que nos solicitan la creación o modificación de usuarios, usuario o administrador, no administrador global en convenio, de una unidad.
-### Condiciones de resolución
+### Condiciones previas a su resolución
 Los usuarios que solicitan permisos en unidades DIR para el portal de Organismos deben estar dados de alta en Autentica, además, deberán aportar la documentación que sustente dicha solicitud (acta de toma de posesión o documento firmado electrónicamente por la máxima autoridad de la unidad solicitando expresamente los permisos para dicha persona en esa unidad).
 ### Resolución
 Escalado a N3
@@ -16,8 +16,8 @@ Escalado a N3
 ## 3. Solicitud de visibilidad entre una Administración y un RCF
 ### Resumen
 Un organismo solicita la visibilidad entre su administración y un RCF.
-### Condiciones para su resolución
-El usuario deberá 
+### Condiciones previas a su resolución
+El usuario deberá:
 * Estar debidamente identificado con Autentica
 * Informar del código de la Unidad DIR 
 * Informar del nombre de la Plataforma (RCF) con la que quiere visibilidad.
