@@ -5,7 +5,7 @@ Personas que abren incidencias o peticiones de servicio solicitando p**ermisos s
 >Cualquier incidencia de organismos adheridos a FACe tienen que estar autenticados previamente con Autentica para poder identificar al 
 >usuario que está solicitando algo o reportando un error. Por favor, abra una nueva incidencia autenticándose previamente. Toda la documentación, como el >manual de organismos, está publicada en el área de descargas de la página para FACe del portal del PAe en: >https://administracionelectronica.gob.es/ctt/face Saludos
 
-## 2. Solicitud de creación o modificación de usuarios de una unidad
+## 2. Altas, bajas o modificación de permisos en Organismos
 ### Resumen incidencia
 Se recibe una incidencia en la que nos solicitan la creación o modificación de usuarios, usuario o administrador, no administrador global en convenio, de una unidad.
 ### Condiciones previas a su resolución
