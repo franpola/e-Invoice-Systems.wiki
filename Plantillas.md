@@ -1,3 +1,12 @@
+### Ayuntamientos
+
+Se recibe una incidencia en la que nos solicitan la creación o modificación de usuarios, usuario o administrador, no administrador global en convenio, de una unidad.
+
+## Pasos para su resolución
+Los usuarios que solicitan permisos en unidades DIR para el portal de Organismos deben estar dados de alta en Autentica, además, deberán aportar la documentación que sustente dicha solicitud (acta de toma de posesión o documento firmado electrónicamente por la máxima autoridad de la unidad solicitando expresamente los permisos para dicha persona en esa unidad).
+
+
+
 ## En respuesta a consultas sobre facturas que no llegan al destinatario
 
 Buenos días,
