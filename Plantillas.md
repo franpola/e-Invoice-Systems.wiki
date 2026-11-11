@@ -1,6 +1,6 @@
-
+# Presentación de facturas
 <details>
-<summary><b>Proveedores</b></summary>
+<summary><b>Preguntas frecuentes</b></summary>
 
 ## Consultas sobre facturas que no llegan al destinatario
 ### 1. Uso equivocado del entorno de pruebas para enviar facturas
