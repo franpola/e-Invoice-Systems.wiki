@@ -3,7 +3,7 @@
 <summary><b>Preguntas frecuentes</b></summary>
 
 ## Consultas sobre facturas que no llegan al destinatario
-### 1. Uso equivocado del entorno de pruebas para enviar facturas
+### 1. Uso equivocado del entorno de pruebas para enviar facturas o usuarios que reclaman que sus facturas no llegan a su destino
 Buenos días,
  
 [Caso A: Una factura] La factura que nos indica ha sido remitida al entorno de PRUEBAS de FACe, es decir, nunca llegará a sus clientes porque no es un entorno productivo.
@@ -21,32 +21,12 @@ La página https://se-proveedores.face.gob.es/ es el entorno de pruebas. Las fac
 Reciba un cordial saludo.
 
 Centro de Servicios - Agencia Estatal de Administración Digital
+
 </details>
 
-## Ayuntamientos
-
-Se recibe una incidencia en la que nos solicitan la creación o modificación de usuarios, usuario o administrador, no administrador global en convenio, de una unidad.
-
-Los usuarios que solicitan permisos en unidades DIR para el portal de Organismos deben estar dados de alta en Autentica, además, deberán aportar la documentación que sustente dicha solicitud (acta de toma de posesión o documento firmado electrónicamente por la máxima autoridad de la unidad solicitando expresamente los permisos para dicha persona en esa unidad).
-
-
-
-## En respuesta a consultas sobre facturas que no llegan al destinatario
-
-Buenos días,
-
-Si en el pie de la factura aparece lo siguiente:
-
-DIRECCION DE VALIDACIÓN: https://se-run.redsara.es/oihd08bd
-
-Significa que la factura se ha remitido al entorno de pruebas y por lo tanto no llegará a su destino y tendrá que enviarla de nuevo desde el portal de Producción: https://proveedores.face.gob.es/inicio
-
-En caso de que aparezca:
-DIRECCION DE VALIDACION: https://run.gob.es/hsb1G6VBnR
-
-Entonces puede adjuntarlas y enviárnoslas para que lo revisemos.
-
-Un saludo
+# Validación de los datos de la factura
+<details>
+<summary><b>Preguntas frecuentes</b></summary>
 
 ## En respuesta a temas de validación de datos de la factura
 
@@ -77,6 +57,11 @@ Gracias.
 El soporte técnico a la aplicación Facturae de generación de facturas electrónicas ha dejado de prestarse. Desde FACe únicamente se atienden incidencias de remisión y consulta de facturas, no se atienden cuestiones de generación de facturas electrónicas o de problemas relacionados con Facturae. Si tiene necesidad de remitir una factura a la administración pública y no sabe cómo hacerlo, en el siguiente [enlace](https://face.gob.es/es/proveedores-servicios) puede encontrar un listado de empresas de servicios de facturación que ya están conectadas con FACe. En dicho listado se informa de los diferentes servicios que ofrecen cada una de ellas y si éstos son gratuitos o de pago.
 
 Un saludo
+</details>
+
+# Notificaciones y correos
+<details>
+<summary><b>Preguntas frecuentes</b></summary>
 
 ## En respuesta a incidencias de recepcion masiva de correos
 
@@ -84,21 +69,32 @@ Recepción de correos electrónicos repetidos de cambio de estado de facturas.
 
 Buenos días
 
-
 Hemos revisado la información facilitada y para poder analizar la incidencia necesitamos que nos indiquen los números de registro de las dos facturas afectadas y el correo electrónico en el que están recibiendo las notificaciones.
-
-
 
 Asimismo les agradeceríamos que nos confirmaran desde cuándo se produce esta situación y que adjunten un ejemplo completo de alguno de los correos recibidos.
 
-Número de registro FACe o REGAGE de las dos facturas afectadas.
-Correo electrónico donde reciben las notificaciones.
-Fecha aproximada de inicio del problema.
-Ejemplo de alguno de los correos recibidos incluyendo cabeceras si es posible.
-Confirmación de si existen más usuarios afectados en la misma organización.
+* Número de registro FACe o REGAGE de las dos facturas afectadas.
+* Correo electrónico donde reciben las notificaciones.
+* Fecha aproximada de inicio del problema.
+* Ejemplo de alguno de los correos recibidos incluyendo cabeceras si es posible.
+* Confirmación de si existen más usuarios afectados en la misma organización.
 
 Una vez dispongamos de esta información podremos revisar el caso y trasladarlo al equipo correspondiente para su análisis.
 
 
 
 Saludos.
+</details>
+
+# Entidades locales
+<details>
+<summary><b>Preguntas frecuentes</b></summary>
+
+## Ayuntamientos
+
+Se recibe una incidencia en la que nos solicitan la creación o modificación de usuarios, usuario o administrador, no administrador global en convenio, de una unidad.
+
+Los usuarios que solicitan permisos en unidades DIR para el portal de Organismos deben estar dados de alta en Autentica, además, deberán aportar la documentación que sustente dicha solicitud (acta de toma de posesión o documento firmado electrónicamente por la máxima autoridad de la unidad solicitando expresamente los permisos para dicha persona en esa unidad).
+
+</details>
+
