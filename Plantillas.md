@@ -90,11 +90,17 @@ Saludos.
 <details>
 <summary><b>Preguntas frecuentes</b></summary>
 
-## Ayuntamientos
+## Solicitudes alta o modificación de permisos sobre la unidad
 
 Se recibe una incidencia en la que nos solicitan la creación o modificación de usuarios, usuario o administrador, no administrador global en convenio, de una unidad.
 
 Los usuarios que solicitan permisos en unidades DIR para el portal de Organismos deben estar dados de alta en Autentica, además, deberán aportar la documentación que sustente dicha solicitud (acta de toma de posesión o documento firmado electrónicamente por la máxima autoridad de la unidad solicitando expresamente los permisos para dicha persona en esa unidad).
+
+## Solicitudes de renovación de certificados
+
+Buenos días, En esta nueva versión de FACe ya no es necesario poner incidencia para poder actualizar los certificados de los RCF. En el portal de integradores (https://integradores.face.gob.es/inicio) los administradores globales o el certificado de la propia entidad, podrán gestionar de manera autónoma el perfil del RCF, asociar o desasociar certificados y gestionar autorizados del perfil. Les recomendamos que se loguen con un certificado de la entidad la primera vez y nombren diferentes autorizados de perfil.
+
+Un saludo
 
 </details>
 
