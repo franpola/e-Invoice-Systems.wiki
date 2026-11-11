@@ -1,3 +1,22 @@
+## Facturas en entorno de pruebas
+Buenos días,
+ 
+[Caso A: Una factura] La factura que nos indica ha sido remitida al entorno de PRUEBAS de FACe, es decir, nunca llegará a sus clientes porque no es un entorno productivo.
+ 
+[Caso B: Dos facturas] Las dos facturas que nos indican presentan el mismo problema: han sido remitidas al entorno de PRUEBAS de FACe, es decir, nunca llegarán a sus clientes porque no es un entorno productivo.
+ 
+[Caso C: Múltiples facturas] Todas las facturas que nos indican presentan el mismo problema: han sido remitidas al entorno de PRUEBAS de FACe, es decir, nunca llegarán a sus clientes porque no es un entorno productivo.
+ 
+Esto se puede detectar examinando el Justificante de Registro para la factura y comprobando el firmante que se indica en el pie de página: en las facturas remitidas al entorno de pruebas el firmante es "SELLO ENTIDAD SGAD PRUEBAS", mientras que en las facturas remitidas al entorno de producción el firmante es "SELLO ELECTRONICO DE LA SGAD".
+ 
+Deberán volver a remitir las facturas a través del entorno de Producción del Portal de Proveedores de FACe en la siguiente URL: https://proveedores.face.gob.es/
+ 
+La página https://se-proveedores.face.gob.es/ es el entorno de pruebas. Las facturas remitidas a través de ese portal no son recibidas por sus destinatarios. No se ha de confundir con el entorno real de producción del Portal de Proveedores de FACe, que se encuentra en la siguiente URL: https://proveedores.face.gob.es/
+ 
+Reciba un cordial saludo.
+
+Centro de Servicios - Agencia Estatal de Administración Digital
+
 ## Ayuntamientos
 
 Se recibe una incidencia en la que nos solicitan la creación o modificación de usuarios, usuario o administrador, no administrador global en convenio, de una unidad.
