@@ -1,4 +1,9 @@
-## Facturas en entorno de pruebas
+
+<details>
+<summary><b>Proveedores</b></summary>
+
+## Consultas sobre facturas que no llegan al destinatario
+### 1. Uso equivocado del entorno de pruebas para enviar facturas
 Buenos días,
  
 [Caso A: Una factura] La factura que nos indica ha sido remitida al entorno de PRUEBAS de FACe, es decir, nunca llegará a sus clientes porque no es un entorno productivo.
@@ -16,6 +21,7 @@ La página https://se-proveedores.face.gob.es/ es el entorno de pruebas. Las fac
 Reciba un cordial saludo.
 
 Centro de Servicios - Agencia Estatal de Administración Digital
+</details>
 
 ## Ayuntamientos
 
