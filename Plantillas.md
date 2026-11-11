@@ -102,5 +102,14 @@ Buenos días, En esta nueva versión de FACe ya no es necesario poner incidencia
 
 Un saludo
 
+## Apertura de incidencias sin autenticar
+
+Buenos días: 
+
+Cualquier incidencia o solicitud proveniente de organismos oficiales adheridos a FACe al entrar en el portal de soporte "https://servicios.administraciondigital.gob.es/index.html" se debe de elegir la opción "Acceso autenticado" para así poder identificar al usuario que está solicitando algo o reportando un error. 
+
+Por favor, abra una nueva incidencia autenticándose previamente. 
+
+Disculpe las molestias.
 </details>
 
