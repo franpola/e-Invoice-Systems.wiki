@@ -34,6 +34,7 @@ Centro de Servicios - Agencia Estatal de Administración Digital
 `* Los datos del órgano gestor no son correctos` <br>
 `* Los datos de la unidad tramitadora no son correctos`
 
+El manual de N1 solo indica que se ha de solicitar la factura que da problemas en xml, no especifica los pasos a seguir cuando el usuario recibe ese error en la validacion.
  
 
 ## En respuesta a temas de validación de datos de la factura
