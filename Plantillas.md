@@ -28,6 +28,14 @@ Centro de Servicios - Agencia Estatal de Administración Digital
 <details>
 <summary><b>Preguntas frecuentes</b></summary>
 
+## Error de validación en los códigos DIR 
+### Ejemplo 1
+`* Los datos de la oficina contable no son correctos` <br>
+`* Los datos del órgano gestor no son correctos` <br>
+`* Los datos de la unidad tramitadora no son correctos`
+
+ 
+
 ## En respuesta a temas de validación de datos de la factura
 
 Buenos días,
