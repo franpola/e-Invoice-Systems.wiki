@@ -41,7 +41,8 @@ La busqueda de tickets similares muchos tienen soluciones genéricas que no apor
 * Códigos DIR no incluidos en el XML
 
 Los pasos lógicos para comprobar los códigos:
-- Mirar en el directorio DIR3 si existen y si están activos
+
+- Mirar en el directorio DIR3 si existen y si están activos.
 - Búsqueda de relaciones en la web de proveedores.
 
 ## En respuesta a temas de validación de datos de la factura
