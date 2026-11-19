@@ -1,3 +1,25 @@
+# Consulta y seguimiento de facturas
+<details>
+<summary><b>Preguntas frecuentes</b></summary>
+
+Para consultar las facturas emitidas a través de **FACe**, debes acceder a la opción **"Consultar facturas"** dentro del menú de **Gestión de facturas**
+
+A continuación se detallan los aspectos clave de la consulta y el seguimiento:
+
+1. **Visualización inicial:** Al ingresar, el portal muestra por defecto un listado de las facturas en formato de tabla con **5 registros por página**, teniendo la opción de cambiar la vista a formato de lista.
+2. **Buscador simple y avanzado:**
+     * Puedes realizar una búsqueda rápida o pulsar el botón **"Filtros"** para abrir el **buscador avanzado** y combinar distintos criterios (fechas, estado, unidad tramitadora, etc.).
+     * El sistema mantiene el resultado de la búsqueda guardado aun cuando te desplaces a otros módulos del portal[3].
+3. **Detalle de la factura:** Al pulsar sobre **"Ver Detalle"** en una factura específica, podrás consultar[4]:
+     * **Datos identificativos:** Número de registro (REC/REGAGE), serie/número, importe y fecha de registro[4].
+     * **Destinatario y unidades:** NIF del destinatario y datos de las tres unidades administrativas (Oficina contable, Órgano gestor y Unidad tramitadora).
+     * **Estado de la factura:** Identificable fácilmente mediante una leyenda de colores (Registrada, Registrada RCF, En Trámite, Pagada, Rechazada, Anulada)[5].
+     * **Otros datos:** Estado de solicitudes de anulación y cesión de crédito (si aplica)[4].
+4. **Exportar a CSV:** Puedes descargar un listado en formato `.csv` con todas tus facturas o con los resultados filtrados, siempre que la búsqueda devuelva menos de 3.000 registros[6].
+5. **Consulta como representante legal:** Si previamente activaste la casilla para actuar como representante legal, el portal te permitirá filtrar y visualizar tanto tus facturas como las de las empresas o representados asociados a tu NIF
+
+</details>
+
 # Presentación de facturas
 <details>
 <summary><b>Preguntas frecuentes</b></summary>
