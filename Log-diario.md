@@ -1,4 +1,14 @@
 # Viernes 20 de Noviembre
+## I145537 
+Error de validación, tripleta codigos DIR
+
+## I146314
+Problemas al descargar facturas mediente WS.
+https://webservice.face.gob.es/facturasrcf2
+El servidor retorna un error 500 Internal server error
+
+Accion
+- Se solicita el mensaje XML SOAP de respuesta.
 ## I146316 
 Solicita un justificante de una factura de Diciembre de 2024.
  - Se localiza factura pero no hay opción de descargar justificante.
