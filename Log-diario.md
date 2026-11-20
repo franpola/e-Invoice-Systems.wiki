@@ -1,5 +1,5 @@
-Vie 20/11 
-### I146316 
+# Viernes 20 de Noviembre
+## I146316 
 Solicita un justificante de una factura de Diciembre de 2024.
  - Se localiza factura pero no hay opción de descargar justificante.
  - En el menu Facturas - Descargas hay un botón "Descargar" pero está deshabilitado y no se si lo que descarga es el justificante u otra cosa.
