@@ -1,4 +1,4 @@
-20/11 
+Vie 20/11 
 ### I146316 
 Solicita un justificante de una factura de Diciembre de 2024.
  - Se localiza factura pero no hay opción de descargar justificante.
