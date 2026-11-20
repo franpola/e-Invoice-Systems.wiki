@@ -1,1 +1,16 @@
-20/11
+20/11 
+### I146316 
+Solicita un justificante de una factura de Diciembre de 2024.
+ - Se localiza factura pero no hay opción de descargar justificante.
+ - En el menu Facturas - Descargas hay un botón "Descargar" pero está deshabilitado y no se si lo que descarga es el justificante u otra cosa.
+ - El Manual N1, ni el de Proveedores indican nada sobre la posibilidad de descargarse un justificante  posteriori.
+
+Accion
+1. Indicar que contacte con el Ayuntamiento ya que la factura esta parada desde Enero de 2025.
+2. Se le pide escrito formal en pdf firmado por el responsable para continuar la investigación.
+
+### P138629
+Error de validación
+- El NIF no es valido
+- Se comprueba en https://validardni.es/ y es correcto.
+- El error aparece al validar una factura así que se le solicita en formato xsig.
