@@ -8,6 +8,7 @@ Solicita un justificante de una factura de Diciembre de 2024.
 Accion
 1. Indicar que contacte con el Ayuntamiento ya que la factura esta parada desde Enero de 2025.
 2. Se le pide escrito formal en pdf firmado por el responsable para continuar la investigación.
+3. Se le indica que puede descargar el justificante desde el detalle de la factura
 
 ### P138629
 Error de validación
