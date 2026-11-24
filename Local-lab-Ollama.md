@@ -1,0 +1,3 @@
+bge-m3:latest es la etiqueta por defecto en [Ollama](https://ollama.com/library/bge-m3) del modelo de embeddings multilingüe BGE-M3 (BAAI General Embedding M3), desarrollado por el Beijing Academy of Artificial Intelligence (BAAI) bajo licencia MIT
+
+Llama 3.1 8B es un es un modelo de lenguaje grande (LLM) compacto y de código abierto desarrollado por Meta, lanzado el 23 de julio de 2024. Cuenta con 8 mil millones de parámetros, una ventana de contexto de 128K tokens y soporte multilingüe.
