@@ -11,4 +11,4 @@ Columnas E,F y K
 
 Rellena la ultima columna con lo clasificado segun las palabras clave de la formula de Excel
 
-<img width="1511" height="254" alt="image" src="https://github.com/user-attachments/assets/87bf30ab-b0dd-421d-8ad8-3c4dd9540a72" />
+<img width="1411" height="254" alt="image" src="https://github.com/user-attachments/assets/87bf30ab-b0dd-421d-8ad8-3c4dd9540a72" />
