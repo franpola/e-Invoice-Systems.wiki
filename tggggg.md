@@ -12,8 +12,9 @@ A --> M["Monitoring"]
 M --> D{"Detection"}
 D -- Yes --> S2
 D -- No --> M
+```
 
 classDef term fill:#3b6ea5,stroke:#3b6ea5,color:#fff;
 class A,Z term;
 
-```
+
