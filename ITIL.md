@@ -18,7 +18,7 @@ Turns strategy into blueprints for new or modified services, covering architectu
 >[!TIP]
 >A service catalog renewal follows a structured seven-step lifecycle from auditing demand to ongoing governance so you don't end up migrating old clutter into a new layout.
 
-#### :point_right:  1. Audit Usage & Gather Demand Data 
+#### 👉   1. Audit Usage & Gather Demand Data 
 * **Review current analytics:** Pull ticket data from the last 6–12 months to see which catalog items get used, which have zero requests, and where users abandon forms.
 * **Check unstructured channels:** Analyze Service Desk emails, chat logs, and "General Request" tickets to spot popular services missing from the catalog.
 * **Collect user feedback:** Interview frequent requesters and Service Desk agents about confusing terminology, broken links, and painful approval delays.
