@@ -4,9 +4,9 @@
 | :--- | :--- |
 | **Service Strategy** | Defines business goals, market needs, and which IT services to fund. |
 | **Service Design** | Turns strategy into blueprints covering architecture, processes, SLAs, security, and capacity. |
-| **Service Transition** | *(Add summary)* |
-| **Service Operation** | *(Add summary)* |
-| **Continual Service Improvement** | *(Add summary)* |
+| **Service Transition** | Builds, tests, and deploys new or changed services into live production—or retires old ones—while managing risk and change. |
+| **Service Operation** | Handles day-to-day delivery and support so services stay reliable and meet agreed performance levels, including incident, problem, and request management. |
+| **Continual Service Improvement** | Tracks metrics, reviews performance, and applies ongoing improvements across services and processes to match changing business needs |
 
 ## Service Strategy 
 Defines business goals, market needs, and service opportunities to decide which IT services to offer and how to fund them.
