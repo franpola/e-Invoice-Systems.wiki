@@ -16,7 +16,7 @@ Turns strategy into blueprints for new or modified services, covering architectu
 
 ### Service Catalog Management
 >[!TIP]
->A service catalog renewal follows a structured seven-step lifecycle from auditing demand to ongoing governance so you don't end up migrating old clutter into a new layout.
+>A service catalog renewal follows a structured seven-step lifecycle from auditing demand to ongoing governance so you don't end up **migrating old clutter into a new layout.**
 
 #### 👉   1. Audit Usage & Gather Demand Data 
 * **Review current analytics:** Pull ticket data from the last 6–12 months to see which catalog items get used, which have zero requests, and where users abandon forms.
